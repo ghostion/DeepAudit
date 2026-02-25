@@ -237,7 +237,7 @@ langgraph==1.0.5
     # via
     #   deepaudit-backend (pyproject.toml)
     #   langchain
-langgraph-checkpoint==3.0.1
+langgraph-checkpoint==4.0.0
     # via
     #   langgraph
     #   langgraph-prebuilt
