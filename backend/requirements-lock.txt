@@ -83,7 +83,7 @@ coloredlogs==15.0.1
     # via onnxruntime
 colorlog==6.10.1
     # via deepaudit-backend (pyproject.toml)
-cryptography==46.0.3
+cryptography==46.0.7
     # via
     #   authlib
     #   python-jose
