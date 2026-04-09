@@ -461,7 +461,7 @@ regex==2025.11.3
     #   tiktoken
 reportlab==4.4.5
     # via deepaudit-backend (pyproject.toml)
-requests==2.32.5
+requests==2.33.0
     # via
     #   cachecontrol
     #   docker
