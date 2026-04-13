@@ -343,7 +343,7 @@ passlib==1.7.4
     # via deepaudit-backend (pyproject.toml)
 phply==1.2.6
     # via deepaudit-backend (pyproject.toml)
-pillow==12.0.0
+pillow==12.2.0
     # via
     #   reportlab
     #   weasyprint
