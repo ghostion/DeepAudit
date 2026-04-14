@@ -93,7 +93,7 @@ mysql = ["mysqlclient>=2.2.0"]
 
 # Development tools
 dev = [
-    "pytest>=7.4.0",
+    "pytest>=9.0.3",
     "pytest-asyncio>=0.21.0",
     "pytest-cov>=4.1.0",
     "black>=23.0.0",
@@ -206,7 +206,7 @@ exclude_lines = [
 
 [dependency-groups]
 dev = [
-    "pytest>=7.4.0",
+    "pytest>=9.0.3",
     "pytest-asyncio>=0.21.0",
     "pytest-cov>=4.1.0",
     "black>=23.0.0",
