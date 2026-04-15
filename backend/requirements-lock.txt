@@ -435,7 +435,7 @@ python-dotenv==1.2.1
     #   uvicorn
 python-jose==3.5.0
     # via deepaudit-backend (pyproject.toml)
-python-multipart==0.0.20
+python-multipart==0.0.26
     # via deepaudit-backend (pyproject.toml)
 pyyaml==6.0.3
     # via
