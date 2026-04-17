@@ -231,7 +231,7 @@ langchain-core==1.2.0
     #   langgraph-prebuilt
 langchain-openai==1.1.3
     # via deepaudit-backend (pyproject.toml)
-langchain-text-splitters==1.1.0
+langchain-text-splitters==1.1.2
     # via langchain-classic
 langgraph==1.0.5
     # via
