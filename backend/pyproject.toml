@@ -38,7 +38,7 @@ dependencies = [
     "httpx>=0.25.0",
 
     # ============ LLM Integration ============
-    "litellm>=1.0.0",
+    "litellm>=1.83.7",
     "tiktoken>=0.5.2",
 
     # ============ Report Generation ============
