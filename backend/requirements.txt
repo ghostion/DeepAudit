@@ -71,7 +71,7 @@ portalocker>=2.0.0
 prettytable>=3.0.0
 rarfile>=4.0
 beautifulsoup4>=4.12.0
-django>=4.2.0
+django>=5.2.14
 
 # ============ Optional: MySQL support for Kunlun-M Web mode ============
 # mysqlclient>=2.2.0
