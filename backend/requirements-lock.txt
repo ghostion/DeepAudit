@@ -219,7 +219,7 @@ langchain-classic==1.0.0
     # via langchain-community
 langchain-community==0.4.1
     # via deepaudit-backend (pyproject.toml)
-langchain-core==1.2.0
+langchain-core==1.3.3
     # via
     #   langchain
     #   langchain-classic
